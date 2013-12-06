@@ -1,3 +1,3 @@
-![some beatflower visualizations, all with the same settings, but different music](https://www.facebook.com/photo.php?fbid=10201630364374876&l=5e2feeb0f2)
+![some beatflower visualizations, all with the same settings, but different music](https://fbcdn-sphotos-f-a.akamaihd.net/hphotos-ak-frc3/1495385_10201630364374876_1324240000_o.jpg)
 
-![it looks hot and vivid](https://www.facebook.com/photo.php?fbid=10201574798145755&l=1ec303fdfa)
+![it looks hot and vivid](https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-frc3/1391433_10201574798145755_297673925_n.jpg)
